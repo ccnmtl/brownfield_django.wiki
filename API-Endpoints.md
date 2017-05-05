@@ -6,4 +6,11 @@ Examples:
 * Initial State
 * Existing State
 
+[TeamInfoView](https://github.com/ccnmtl/brownfield_django/blob/master/brownfield_django/main/views.py#L536) - As the user interacts with the simulation, the Flash component calls this view to save state.
 
+Url: [team/(?P<pk>\d+)/info/](https://github.com/ccnmtl/brownfield_django/blob/master/brownfield_django/urls.py#L83)
+
+Examples:
+* Save Question
+* Save Recon
+* Save Visit
