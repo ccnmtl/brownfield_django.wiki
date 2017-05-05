@@ -4,8 +4,8 @@ Returns an .xml document that describes the team's current state. The Flash comp
 Url: [team/(?P<pk>\d+)/history/](https://github.com/ccnmtl/brownfield_django/blob/master/brownfield_django/urls.py#L80)
 
 Returns:
-* Initial State
-* Existing State
+* [Initial State](https://github.com/ccnmtl/brownfield_django/tree/master/test_data/initial_teamstate.xml)
+* [Existing State](https://github.com/ccnmtl/brownfield_django/tree/master/test_data/teamstate.xml)
 
 ### [TeamInfoView](https://github.com/ccnmtl/brownfield_django/blob/master/brownfield_django/main/views.py#L536)  
 As the user interacts with the simulation, the Flash component calls this view to save state for site history explorations and and visual recon.
@@ -13,9 +13,9 @@ As the user interacts with the simulation, the Flash component calls this view t
 Url: [team/(?P<pk>\d+)/info/](https://github.com/ccnmtl/brownfield_django/blob/master/brownfield_django/urls.py#L83)
 
 Input:
-* [Save question data]()
-* [Save recon data]()
-* [Save visit data]()
+* [Save question data](https://github.com/ccnmtl/brownfield_django/tree/master/test_data/save_question.json)
+* [Save recon data](https://github.com/ccnmtl/brownfield_django/tree/master/test_data/save_recon.json)
+* [Save visit data](https://github.com/ccnmtl/brownfield_django/tree/master/test_data/save_visit.json)
 
 Returns:
 * ```<data><response>OK</response></data>```
@@ -26,7 +26,7 @@ As the user selects and perform tests, the Flash component calls this view to sa
 Url: [team/(?P<pk>\d+)/test/](https://github.com/ccnmtl/brownfield_django/blob/master/brownfield_django/urls.py#L84)
 
 Input:
-* [Save excavation test]()
+* [Save excavation test](https://github.com/ccnmtl/brownfield_django/tree/master/test_data/save_excavation_test.json)
 
 Returns:
 * ```<data><response>OK</response></data>```
