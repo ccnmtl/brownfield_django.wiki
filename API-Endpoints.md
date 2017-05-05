@@ -37,7 +37,7 @@ This view is used to demo the Brownfield simulation. It returns an .xml document
 Url: [demo/history/](https://github.com/ccnmtl/brownfield_django/blob/master/brownfield_django/urls.py#L77) 
 
 Returns:
-* Initial State
+* [Initial State](https://github.com/ccnmtl/brownfield_django/tree/master/test_data/initial_teamstate.xml)
 
 ### [BrownfieldInfoView](https://github.com/ccnmtl/brownfield_django/blob/master/brownfield_django/main/views.py#L426) and [BrownfieldTestView](https://github.com/ccnmtl/brownfield_django/blob/master/brownfield_django/main/views.py#L460)
 These views are used to demo the Brownfield simulation. As the user executes tests, performs visual recon and explores the site history, this view mocks state saving operations. No data is actually saved.
