@@ -31,7 +31,7 @@ Input:
 Returns:
 * ```<data><response>OK</response></data>```
 
-### [BrownfieldHistoryView]()
+### [BrownfieldHistoryView](https://github.com/ccnmtl/brownfield_django/blob/master/brownfield_django/main/views.py#L443)
 This view is used to demo the Brownfield simulation. It returns an .xml document that describes an initial starting state.
 
 Url: [demo/history/](https://github.com/ccnmtl/brownfield_django/blob/master/brownfield_django/urls.py#L77) 
@@ -39,7 +39,7 @@ Url: [demo/history/](https://github.com/ccnmtl/brownfield_django/blob/master/bro
 Returns:
 * Initial State
 
-### [BrownfieldInfoView]() and [BrownfieldTestView]()
+### [BrownfieldInfoView](https://github.com/ccnmtl/brownfield_django/blob/master/brownfield_django/main/views.py#L426) and [BrownfieldTestView](https://github.com/ccnmtl/brownfield_django/blob/master/brownfield_django/main/views.py#L460)
 These views are used to demo the Brownfield simulation. As the user executes tests, performs visual recon and explores the site history, this view mocks state saving operations. No data is actually saved.
 
 Url: [demo/info/](https://github.com/ccnmtl/brownfield_django/blob/master/brownfield_django/urls.py#L76) and [demo/test/](https://github.com/ccnmtl/brownfield_django/blob/master/brownfield_django/urls.py#L78)
