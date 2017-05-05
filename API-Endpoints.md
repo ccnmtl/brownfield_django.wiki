@@ -43,3 +43,6 @@ Returns:
 These views are used to demo the Brownfield simulation. As the user executes tests, performs visual recon and explores the site history, this view mocks state saving operations. No data is actually saved.
 
 Url: [demo/info/](https://github.com/ccnmtl/brownfield_django/blob/master/brownfield_django/urls.py#L76) and [demo/test/](https://github.com/ccnmtl/brownfield_django/blob/master/brownfield_django/urls.py#L78)
+
+Returns:
+* ```<data><response>OK</response></data>```
